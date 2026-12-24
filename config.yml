@@ -1,0 +1,6 @@
+# All messages are made up. I had no company data.
+days: 30
+messages_a_day: 60
+sure: 0.6          # below this, a person chooses the desk
+retrain_every: 7   # days
+repeat_days: 3     # a second message about the same order and the same matter within 3 days is a repeat
