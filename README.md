@@ -4,7 +4,11 @@ Customers write from a website, two marketplaces and a shop. Each message has to
 
 **[Open the mail room](https://harshpaswanpro.github.io/which-desk/)** and type your own message to see where it goes.
 
-![Message cards on a belt pass a cleaning gate and a reader, then go to six desks. Unsure ones go to a person first.](assets/desk.png)
+![A coral pink post hall: glass air tubes run from a brass reading machine to six cabinets, and a message waits on a paper slip.](assets/hall.jpg)
+
+Sort ten messages yourself, type your own words and watch the capsule fly to a desk, or run the whole month.
+
+![A whole month: capsules fill six glass jars, one for each desk.](assets/month.jpg)
 
 ## What it found
 
@@ -33,7 +37,7 @@ Customers write from a website, two marketplaces and a shop. Each message has to
 5. **Join.** A second message about the same order and matter within 3 days joins the first one (`sql/3_queue.sql`). It found 305 of the 314 repeats, with no false ones.
 6. **Report.** `sql/4_size_fault.sql` looks for one product and size with far too many size messages.
 
-`src/desk/api.py` is a small FastAPI service, so another system can send a message and get a desk back. The web page runs the same model in the browser.
+`src/desk/api.py` is a small FastAPI service, so another system can send a message and get a desk back. The web page runs the same model in the browser, in a 3D post hall made in code with three.js (`web/room.js`).
 
 ```
 docker run -d -p 5432:5432 -e POSTGRES_USER=desk -e POSTGRES_PASSWORD=desk postgres:16
