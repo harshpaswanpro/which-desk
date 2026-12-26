@@ -1,5 +1,7 @@
 # Which desk?
 
+> **Which team should answer this message?** A model with a person on the unsure ones gets 98% right. A keyword list gets 62%.
+
 Customers write from a website, two marketplaces and a shop. Each message has to reach the right team. This project is a small data pipeline that does it: PostgreSQL cleans the messages, a machine learning model chooses a desk, and a person decides when the model is unsure.
 
 **[Open the mail room](https://harshpaswanpro.github.io/which-desk/)** and type your own message to see where it goes.
